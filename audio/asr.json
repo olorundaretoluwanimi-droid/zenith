@@ -1,0 +1,494 @@
+[
+ {
+  "id": "h01",
+  "ratio": 0.817,
+  "want": "On the first of April, nineteen ninety-eight, in Bloomington, Indiana, the last television came down the line at the old R.C.A. plant. It wasn't a joke. The work was going to Juárez, in Mexico.",
+  "got": "On the 1st of April 1998, in Bloomington, Indiana, the last television came down the line at the old RCA plant.  It wasn't a joke. The work was going to Juarez in Mexico."
+ },
+ {
+  "id": "h02",
+  "ratio": 0.903,
+  "want": "This plant had built more than sixty-five million TVs. Maybe one of them was yours.",
+  "got": "This plant had built more than 65 million TVs.  Maybe one of them was yours."
+ },
+ {
+  "id": "h03",
+  "ratio": 1.0,
+  "want": "Picture it. A walnut cabinet in the corner of the living room. You turn the knob. You hear the hum, then the sound, and then, slowly, the picture.",
+  "got": "Picture it. A walnut cabinet in the corner of the living room. You turn the knob. You  hear the hum, then the sound, and then, slowly, the picture."
+ },
+ {
+  "id": "h04",
+  "ratio": 0.783,
+  "want": "Fifty years before that last set, thirty-one American companies made televisions.",
+  "got": "50 years before that last set, 31 American companies made televisions."
+ },
+ {
+  "id": "h05",
+  "ratio": 1.0,
+  "want": "This is the story of how that number reached zero, and of the towns that built the sets. Every photograph is real, every number has a source, and you'll read the words of the people on the line.",
+  "got": "This is the story of how that number reached zero,  and of the towns that built the sets.  Every photograph is real, every number has a source,  and you'll read the words of the people on the line."
+ },
+ {
+  "id": "h06",
+  "ratio": 0.882,
+  "want": "If your family ever gathered round a Zenith or an R.C.A., this one is for you.",
+  "got": "If your family ever gathered round a Zenith or an RCA, this one is for you."
+ },
+ {
+  "id": "h07",
+  "ratio": 0.571,
+  "want": "This is Mill Town.",
+  "got": "This is Milltown."
+ },
+ {
+  "id": "a01",
+  "ratio": 0.4,
+  "want": "Thirty-one. Chicago.",
+  "got": "31. Chicago."
+ },
+ {
+  "id": "a02",
+  "ratio": 0.892,
+  "want": "It starts with two young men and a radio. Ralph Matthews and Karl Hassel were ham radio operators. In nineteen eighteen they set up a small workshop in Chicago, the Chicago Radio Laboratory.",
+  "got": "It starts with two young men and a radio.  Ralph Matthews and Carl Hassell were ham radio operators.  In 1918, they set up a small workshop in Chicago,  the Chicago Radio Laboratory."
+ },
+ {
+  "id": "a03",
+  "ratio": 0.889,
+  "want": "Their station's call sign was nine Z N. So the radios they built got a name to match. Zenith.",
+  "got": "Their station's call sign was 9ZN, so the radios they built got a name to match, Zenith."
+ },
+ {
+  "id": "a04",
+  "ratio": 0.923,
+  "want": "A navy reserve officer, Lieutenant Commander Eugene McDonald, joined them and put the business on its feet. By nineteen twenty-three it was the Zenith Radio Corporation.",
+  "got": "A Navy Reserve officer, Lieutenant Commander Eugene McDonald joined them and put the business  on its feet.  By 1923, it was the Zenith Radio Corporation."
+ },
+ {
+  "id": "a05",
+  "ratio": 0.9,
+  "want": "Zenith made radios for a quarter of a century. Then, in nineteen forty-eight, it went into television the quick way. It bought Rauland, a Chicago company that made picture tubes.",
+  "got": "Zenith made radios for a quarter of a century.  Then in 1948, it went into television the quick way.  It bought Rowland, a Chicago company that made picture tubes."
+ },
+ {
+  "id": "a06",
+  "ratio": 0.81,
+  "want": "It had a lot of company. That year, thirty-one American companies were selling television sets. A hundred and three models between them.",
+  "got": "It had a lot of company.  That year, 31 American companies were selling television sets.  103 models between them."
+ },
+ {
+  "id": "a07",
+  "ratio": 0.667,
+  "want": "Thirty-one companies. A hundred and three models. Where would they build them all?",
+  "got": "31 companies, 103 models, where would they build them all?"
+ },
+ {
+  "id": "b01",
+  "ratio": 0.667,
+  "want": "Still thirty-one. Bloomington, Indiana.",
+  "got": "Still 31, Bloomington, Indiana."
+ },
+ {
+  "id": "b02",
+  "ratio": 0.868,
+  "want": "In nineteen forty, the Radio Corporation of America, R.C.A., opened a plant in a quiet college town in southern Indiana. It was built to make radios.",
+  "got": "In 1940, the Radio Corporation of America, RCA, opened a plant in a quiet college town  in southern Indiana.  It was built to make radios."
+ },
+ {
+  "id": "b03",
+  "ratio": 0.935,
+  "want": "Here it is from the air in December nineteen forty-one, two days after Pearl Harbor. The plant sits by the railway on the south side of town, with open country beyond.",
+  "got": "Here it is from the air in December 1941, two days after Pearl Harbor.  The plant sits by the railway on the south side of town, with open country beyond."
+ },
+ {
+  "id": "b04",
+  "ratio": 0.839,
+  "want": "After the war, R.C.A. turned it over to television. On the sixth of September, nineteen forty-nine, the first TV set came off the line. The town called it TV Day.",
+  "got": "After the war, RCA turned it over to television.  On the 6th of September, 1949, the first TV set came off the line.  The town called it TV Day."
+ },
+ {
+  "id": "b05",
+  "ratio": 0.632,
+  "want": "Then, on the twenty-fifth of March, nineteen fifty-four, R.C.A. began making something new here. Colour sets. The C.T. one hundred, the first colour television made in numbers.",
+  "got": "Then, on the 25th of March, 1954, RCA began making something new here.  Color sets. The CT-100. The first color television made in numbers."
+ },
+ {
+  "id": "b06",
+  "ratio": 0.64,
+  "want": "A fifteen-inch screen, for about a thousand dollars. Who could afford colour?",
+  "got": "A 15 inch screen for about $1,000.  Who could afford color?"
+ },
+ {
+  "id": "c01",
+  "ratio": 0.667,
+  "want": "Twenty-seven. The living room.",
+  "got": "27. The Living Room"
+ },
+ {
+  "id": "c02",
+  "ratio": 0.889,
+  "want": "Not many people, at first. But the sets got cheaper, and the living room changed. By nineteen sixty there were twenty-seven American TV makers, and two of them were out in front. R.C.A. and Zenith, each with more than a fifth of the market.",
+  "got": "Not many people at first, but the sets got cheaper and the living room changed.  By 1960 there were 27 American TV makers and two of them were out in front.  RCA and Zenith, each with more than a fifth of the market."
+ },
+ {
+  "id": "c03",
+  "ratio": 0.955,
+  "want": "The television was furniture. Walnut, mahogany, blond wood. A console on legs, sometimes with the radio and the record player built in.",
+  "got": "The television was furniture.  Walnut, mahogany, blonde wood.  A console on legs,  sometimes with the radio and the record player built in."
+ },
+ {
+  "id": "c04",
+  "ratio": 0.938,
+  "want": "In nineteen fifty-six, Zenith brought out a remote control with no wire. The Space Command. Zenith didn't invent the remote. But this was the first wireless one that people bought in numbers.",
+  "got": "In 1956, Zenith brought out a remote control with no wire.  The Space Command.  Zenith didn't invent the remote, but this was the first wireless one that people bought in numbers."
+ },
+ {
+  "id": "c05",
+  "ratio": 1.0,
+  "want": "And it worked by sound, not light. Press a button and a tiny hammer struck a metal rod, which rang a note too high for people to hear. The set heard it, and changed the channel.",
+  "got": "and it worked by sound, not light.  Press a button and a tiny hammer struck a metal rod,  which rang a note too high for people to hear.  The set heard it and changed the channel."
+ },
+ {
+  "id": "c06",
+  "ratio": 1.0,
+  "want": "Zenith's slogan said it all. The quality goes in before the name goes on.",
+  "got": "Zenith's slogan said it all.  The quality goes in before the name goes on."
+ },
+ {
+  "id": "c07",
+  "ratio": 1.0,
+  "want": "When a set went dark, the repairman came to the house. Or you pulled the tubes out yourself, took them down to the drugstore, and tried them in the tube tester by the counter.",
+  "got": "When a set went dark, the repairman came to the house, or you pulled the tubes out yourself,  took them down to the drugstore, and tried them in the tube tester by the counter."
+ },
+ {
+  "id": "c08",
+  "ratio": 0.852,
+  "want": "Back in Bloomington, the town called itself the Color Television Capital of the World. At its peak, the R.C.A. plant employed more than eight thousand people.",
+  "got": "Back in Bloomington, the town called itself the color television capital of the world.  At its peak, the RCA plant employed more than 8,000 people."
+ },
+ {
+  "id": "c09",
+  "ratio": 0.686,
+  "want": "It wasn't always a happy place. In nineteen sixty-four, five thousand workers walked out. There were more strikes in sixty-six and sixty-seven. And in nineteen sixty-eight, more than two thousand people were laid off.",
+  "got": "It wasn't always a happy place.  In 1964, 5,000 workers walked out.  There were more strikes in 66 and 67.  And in 1968, more than 2,000 people were laid off."
+ },
+ {
+  "id": "c10",
+  "ratio": 1.0,
+  "want": "The golden age. How long could it last?",
+  "got": "The Golden Age. How long could it last?"
+ },
+ {
+  "id": "d01",
+  "ratio": 0.75,
+  "want": "Eighteen. Memphis, and Springfield.",
+  "got": "18. Memphis and Springfield."
+ },
+ {
+  "id": "d02",
+  "ratio": 0.769,
+  "want": "By nineteen sixty-eight, the twenty-seven had become eighteen. Westinghouse, DuMont, Capehart and six more had given up on television.",
+  "got": "By 1968, the 27 had become 18.  Westinghouse, Dumont, Capehart, and six more had given up on television."
+ },
+ {
+  "id": "d03",
+  "ratio": 1.0,
+  "want": "And there were two warnings, if anyone was listening.",
+  "got": "And there were two warnings if anyone was listening."
+ },
+ {
+  "id": "d04",
+  "ratio": 0.783,
+  "want": "The first came from Memphis. In nineteen sixty-six, R.C.A. moved colour production out of Indiana, to a brand-new plant in Tennessee.",
+  "got": "The first came from Memphis.  In 1966, RCA moved color production out of Indiana  to a brand new plant in Tennessee."
+ },
+ {
+  "id": "d05",
+  "ratio": 0.857,
+  "want": "In January nineteen seventy-one, the Memphis plant stopped making televisions. Five years. By then, R.C.A. was already bringing in sets from its own new factory in Taiwan.",
+  "got": "In January 1971, the Memphis plant stopped making televisions.  Five years.  By then, RCA was already bringing in sets from its own new factory in Taiwan."
+ },
+ {
+  "id": "d06",
+  "ratio": 0.773,
+  "want": "The second warning looked like good news. In nineteen sixty-seven, Zenith bought a hundred and twenty-three acres on the edge of Springfield, Missouri.",
+  "got": "The second warning looked like good news.  In 1967, Zenith bought 123 acres  on the edge of Springfield, Missouri."
+ },
+ {
+  "id": "d07",
+  "ratio": 0.821,
+  "want": "Here's that ground in March nineteen fifty-nine. Fields, beside the new highway. And here it is in September nineteen seventy.",
+  "got": "Here's that ground in March 1959.  Fields beside the new highway, and here it is in September 1970."
+ },
+ {
+  "id": "d08",
+  "ratio": 0.952,
+  "want": "The Springfield plant made the cabinets for portable sets, and put together colour TVs. For Springfield, it looked like the future.",
+  "got": "The Springfield plant made the cabinets for portable sets and put together color TVs.  For Springfield, it looked like the future."
+ },
+ {
+  "id": "d09",
+  "ratio": 1.0,
+  "want": "Eighteen companies. Within six years, half of them would be gone. Where did they go?",
+  "got": "Eighteen companies? Within six years, half of them would be gone. Where did they go?"
+ },
+ {
+  "id": "e01",
+  "ratio": 0.286,
+  "want": "Twelve. The nineteen seventies.",
+  "got": "12. The 1970s"
+ },
+ {
+  "id": "e02",
+  "ratio": 0.774,
+  "want": "By the early seventies, there were twelve. Emerson had quit in nineteen seventy, after heavy losses.",
+  "got": "By the early 70s, there were 12.  Emerson had quit in 1970, after heavy losses."
+ },
+ {
+  "id": "e03",
+  "ratio": 1.0,
+  "want": "And now the sets were coming across the Pacific. Japanese televisions, well made, at prices the American makers said nobody could honestly match.",
+  "got": "And now the sets were coming across the Pacific.  Japanese televisions, well made.  At prices the American makers said nobody could honestly match."
+ },
+ {
+  "id": "e04",
+  "ratio": 0.939,
+  "want": "In nineteen seventy-four, Zenith went to court. It claimed Japan's TV makers had been working together for years, keeping prices high at home and selling cheap in America, to drive American companies out.",
+  "got": "In 1974, Zenith went to court.  It claimed Japan's TV makers had been working together for years,  keeping prices high at home and selling cheap in America  to drive American companies out."
+ },
+ {
+  "id": "e05",
+  "ratio": 0.96,
+  "want": "That same year, the count fell to nine. Matsushita of Japan bought Motorola's television business, and its Quasar brand. Philips of the Netherlands bought Magnavox.",
+  "got": "That same year, the count fell to nine.  Matsushita of Japan bought Motorola's television business  and its Quasar brand.  Phillips of the Netherlands bought Magnavox."
+ },
+ {
+  "id": "e06",
+  "ratio": 0.882,
+  "want": "But it wasn't only the competition moving. In nineteen seventy-one, Zenith opened its first factories outside the United States, in Matamoros, Mexico, and in Taiwan. In nineteen seventy-eight it added another, in Reynosa, Mexico.",
+  "got": "But it wasn't only the competition moving.  In 1971, Zenith opened its first factories outside the United States, in Matamoros, Mexico,  and in Taiwan.  In 1978, it added another in Reynosa, Mexico."
+ },
+ {
+  "id": "e07",
+  "ratio": 1.0,
+  "want": "That same year, Admiral gave up on television. Six left.",
+  "got": "That same year, Admiral gave up on television. Six left."
+ },
+ {
+  "id": "e08",
+  "ratio": 1.0,
+  "want": "Six American TV makers, and Zenith's case still working its way through the courts. Could a court stop it?",
+  "got": "Six American TV makers and Zenith's case still working its way through the courts.  Could a court stop it?"
+ },
+ {
+  "id": "f01",
+  "ratio": 0.5,
+  "want": "Five. Washington.",
+  "got": "5.  Washington"
+ },
+ {
+  "id": "f02",
+  "ratio": 0.583,
+  "want": "In nineteen eighty-one, Philips bought G.T.E. Sylvania's TV business. Five left.",
+  "got": "In 1981, Phillips bought GTE Sylvania's TV business.  Five left."
+ },
+ {
+  "id": "f03",
+  "ratio": 1.0,
+  "want": "Zenith's lawsuit had now gone on for twelve years. In the end, it reached the Supreme Court of the United States.",
+  "got": "Zenith's lawsuit had now gone on for twelve years.  In the end, it reached the Supreme Court of the United States."
+ },
+ {
+  "id": "f04",
+  "ratio": 0.788,
+  "want": "On the twenty-sixth of March, nineteen eighty-six, the Court decided, five votes to four. Against Zenith.",
+  "got": "On the 26th of March, 1986, the court decided five votes to four against Zenith."
+ },
+ {
+  "id": "f05",
+  "ratio": 0.961,
+  "want": "Twenty-one Japanese companies, and companies they controlled, had been accused. The Court said there wasn't enough evidence of a plot to send the case to a jury. And it gave a reason that must have stung in Chicago.",
+  "got": "21 Japanese companies and companies they controlled had been accused.  The court said there wasn't enough evidence of a plot to send the case to a jury, and  it gave a reason that must have stung in Chicago."
+ },
+ {
+  "id": "f06",
+  "ratio": 1.0,
+  "want": "In other words: if they had really been trying to drive Zenith out for twenty years, Zenith would be gone. Zenith was still here. So, the Court reasoned, there was no plot. Four justices disagreed. It didn't matter.",
+  "got": "In other words, if they had really been trying to drive Zenith out for twenty years, Zenith would be gone.  Zenith was still here.  So the court reasoned, there was no plot.  Four justices disagreed. It didn't matter."
+ },
+ {
+  "id": "f07",
+  "ratio": 0.809,
+  "want": "That same year, General Electric bought R.C.A. A year later, G.E. sold the TV business, Bloomington and all, to Thomson, of France.",
+  "got": "That same year, General Electric bought RCA.  A year later, GE sold the TV business, Bloomington and all,  to Thompson of France."
+ },
+ {
+  "id": "f08",
+  "ratio": 0.905,
+  "want": "By the end of nineteen eighty-seven, there was one American TV maker left. Zenith. How long could one company hold on?",
+  "got": "By the end of 1987, there was one American TV maker left, Zenith.  How long could one company hold on?"
+ },
+ {
+  "id": "g01",
+  "ratio": 0.667,
+  "want": "One. Springfield, Missouri.",
+  "got": "1. Springfield, Missouri"
+ },
+ {
+  "id": "g02",
+  "ratio": 0.857,
+  "want": "Zenith's last profitable year was nineteen eighty-eight. After that, it cut, and cut again.",
+  "got": "Zenith's last profitable year was 1988.  After that, it cut and cut again."
+ },
+ {
+  "id": "g03",
+  "ratio": 0.846,
+  "want": "In nineteen ninety-two, it moved fifteen hundred jobs from Springfield to Mexico. The Springfield Business Journal later called it the largest layoff in the city's history.",
+  "got": "In 1992, it moved 1,500 jobs from Springfield to Mexico.  The Springfield Business Journal later called it,  the largest layoff in the city's history."
+ },
+ {
+  "id": "g04",
+  "ratio": 1.0,
+  "want": "But one assembly line kept running. And why it kept running is the strangest part of this story.",
+  "got": "But one assembly line kept running, and why it kept running is the strangest part of this story."
+ },
+ {
+  "id": "g05",
+  "ratio": 1.0,
+  "want": "Zenith's Taiwanese competitors were fighting Zenith's complaints about cheap imports. To complain, under the law, you had to be an American producer. So they collected sworn statements from Springfield workers, and sent them to the Commerce Department.",
+  "got": "Zenith's Taiwanese competitors were fighting Zenith's complaints about cheap imports.  To complain, under the law, you had to be an American producer.  So they collected sworn statements from Springfield workers and sent them to the Commerce Department."
+ },
+ {
+  "id": "g06",
+  "ratio": 1.0,
+  "want": "The workers said the line was putting together sets that came up from Mexico almost finished. Screw in the picture tube, connect a few wires, put on the back.",
+  "got": "The workers said the line was putting together sets that came up from Mexico almost finished.  Screw in the picture tube, connect a few wires, put on the back."
+ },
+ {
+  "id": "g07",
+  "ratio": 0.905,
+  "want": "Zenith denied it. It said the Springfield line made thousands of sets a month and kept about five hundred people at work. The Commerce Department sided with Zenith. But in May nineteen ninety-three, what was left of the line went to Texas, ten miles from the Mexican border.",
+  "got": "Zenith denied it. It said the Springfield line made thousands of sets a month and kept about 500 people at work.  The Commerce Department sided with Zenith. But in May 1993, what was left of the line went to Texas, 10 miles from the Mexican border."
+ },
+ {
+  "id": "g08",
+  "ratio": 0.857,
+  "want": "In nineteen ninety-four, Zenith sold the Springfield plant. The buyer was Bass Pro Shops.",
+  "got": "In 1994, Zenith sold the Springfield plant.  The buyer was Bass Pro Shops."
+ },
+ {
+  "id": "g09",
+  "ratio": 0.741,
+  "want": "And in nineteen ninety-five, the Korean company L.G. took control of Zenith itself.",
+  "got": "and in 1995 the Korean company LG took control of Zenith itself."
+ },
+ {
+  "id": "g10",
+  "ratio": 0.909,
+  "want": "There were still TV plants in America, run by companies from Japan, from Korea, from Europe. In Bloomington, the old R.C.A. plant was still running, for its French owner. But not one American company made televisions any more.",
+  "got": "There were still TV plants in America, run by companies from Japan, from Korea, from  Europe.  In Bloomington, the old RCA plant was still running for its French owner, but not one American  company made televisions anymore."
+ },
+ {
+  "id": "k01",
+  "ratio": 0.5,
+  "want": "Zero. Bloomington, nineteen ninety-eight.",
+  "got": "Zero, Bloomington, 1998."
+ },
+ {
+  "id": "k02",
+  "ratio": 0.717,
+  "want": "In February nineteen ninety-seven, Thomson announced that the Bloomington plant would move to Juárez, Mexico. It even set the date. The first of April, nineteen ninety-eight.",
+  "got": "In February 1997, Thompson announced that the Bloomington plant would move to Juarez, Mexico.  It even set the date, the 1st of April 1998."
+ },
+ {
+  "id": "k03",
+  "ratio": 0.833,
+  "want": "The reason was a number. Between Bloomington and Juárez, the gap in wages was seventeen dollars an hour.",
+  "got": "The reason was a number. Between Bloomington and Juarez, the gap in wages was $17 an hour."
+ },
+ {
+  "id": "k04",
+  "ratio": 0.816,
+  "want": "Eleven hundred people still worked there. Some had been on the line for more than thirty years. Kenneth Wagner had started in November nineteen sixty-five.",
+  "got": "1100 people still worked there. Some had been on the line for more than 30 years.  Kenneth Wagner had started in November 1965."
+ },
+ {
+  "id": "k05",
+  "ratio": 0.864,
+  "want": "On April Fools' Day, nineteen ninety-eight, the last set came down the line. Here's the plant from the air four days later.",
+  "got": "On April Fool's Day, 1998, the last set came down the line.  Here's the plant from the air, four days later."
+ },
+ {
+  "id": "k06",
+  "ratio": 0.935,
+  "want": "And outside Chicago, where Zenith began, there was one more door to close. Zenith's picture-tube plant in Melrose Park, where about two thousand people had worked, shut down in December.",
+  "got": "And outside Chicago, where Zenith began, there was one more door to close.  Zenith's picture tube plant in Melrose Park, where about 2,000 people had worked, shut down in December."
+ },
+ {
+  "id": "k07",
+  "ratio": 1.0,
+  "want": "The people who worked there remembered three shifts, round the clock, seven days a week, and at full speed, up to three and a half million picture tubes a year. Then it went quiet.",
+  "got": "The people who worked there remembered three shifts, round the clock, seven days a week,  and at full speed, up to three and a half million picture tubes a year.  Then it went quiet."
+ },
+ {
+  "id": "k08",
+  "ratio": 1.0,
+  "want": "So what's left?",
+  "got": "So what's left?"
+ },
+ {
+  "id": "m01",
+  "ratio": 1.0,
+  "want": "Here's what's left.",
+  "got": "Here's what's left."
+ },
+ {
+  "id": "m02",
+  "ratio": 0.862,
+  "want": "In Bloomington, the old R.C.A. ground on South Rogers Street belongs to a drug manufacturer, Catalent. Where the colour sets came off the line, they make medicines now.",
+  "got": "In Bloomington, the old RCA ground on South Rogers Street belongs to a drug manufacturer,  Catalint. Where the color sets came off the line, they make medicines now."
+ },
+ {
+  "id": "m03",
+  "ratio": 0.952,
+  "want": "In Springfield, the Zenith plant on Kearney Street is a Bass Pro Shops distribution centre. The same roofs, a different cargo.",
+  "got": "In Springfield, the Zenith plant on Kearney Street is a Bass Pro Shops distribution center.  The same roofs, a different cargo."
+ },
+ {
+  "id": "m04",
+  "ratio": 1.0,
+  "want": "Both towns are still here. They found other work. The industry is what left, all of it.",
+  "got": "Both towns are still here. They found other work. The industry is what left. All of it."
+ },
+ {
+  "id": "m05",
+  "ratio": 0.889,
+  "want": "But Zenith left one more thing behind. In the early nineteen nineties, its engineers worked out a way to send television through the air as digital data. In nineteen ninety-four, the industry chose it. And in December nineteen ninety-six, the government made it part of America's standard for digital TV.",
+  "got": "But Zenith left one more thing behind.  In the early 1990s, its engineers worked out a way to send television through the air as  digital data.  In 1994, the industry chose it, and in December 1996, the government made it part of America's  standard for digital TV."
+ },
+ {
+  "id": "m06",
+  "ratio": 1.0,
+  "want": "Put up an antenna today and tune in your local stations. Most of them still send their pictures that way, in the system Zenith designed.",
+  "got": "Put up an antenna today and tune in your local stations.  Most of them still send their pictures that way in the system Zenith designed."
+ },
+ {
+  "id": "m07",
+  "ratio": 0.897,
+  "want": "No American company makes television sets any more. But your set still listens for Zenith.",
+  "got": "No American company makes television sets anymore,  but your set still listens for Zenith."
+ },
+ {
+  "id": "m08",
+  "ratio": 1.0,
+  "want": "What was your family's TV, and where was it made? Tell us below.",
+  "got": "What was your family's TV and where was it made?  Tell us below."
+ },
+ {
+  "id": "m09",
+  "ratio": 0.857,
+  "want": "Next time on Mill Town: Schenectady. The city General Electric built.",
+  "got": "Next time on Milltown Schenectady, the City General Electric built."
+ }
+]
