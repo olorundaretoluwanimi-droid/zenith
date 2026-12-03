@@ -1,0 +1,35 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Episode 8 thumbnails</title>
+<style>
+@font-face{font-family:Sans;src:url(fonts/sans700.woff2) format('woff2');font-weight:700}
+@font-face{font-family:Mono;src:url(fonts/mono600.woff2) format('woff2');font-weight:600}
+html,body{margin:0;background:#15110D}canvas{display:block}
+</style></head><body><canvas id="c" width="1280" height="720"></canvas>
+<script>
+// Episode 8 thumbnails (1280×720). A: "31 → 0." on a warm console · B: "MADE HERE." on the RCA plant from the air · C: "YOURS?" on the Space Command.
+// Caption bottom-left on all three: ZENITH · RCA · 1948–1998; Mill Town badge top-right; bottom-right kept clear for the video length.
+const W = 1280, H = 720, cv = document.getElementById('c'), x = cv.getContext('2d'), RED = '#E5512F', CREAM = '#FBF6EA';
+const load = s => new Promise(r => { const i = new Image(); i.onload = () => r(i); i.src = s; });
+function cover(im, fx = .5, fy = .5, z = 1, filter = 'none') { const s = Math.max(W / im.width, H / im.height) * z, w = im.width * s, h = im.height * s;
+  x.save(); x.filter = filter; x.drawImage(im, (W - w) * fx, (H - h) * fy, w, h); x.restore(); }
+function shadeL(a = .75, to = .62) { const g = x.createLinearGradient(0, 0, W * to, 0); g.addColorStop(0, `rgba(12,9,7,${a})`); g.addColorStop(1, 'rgba(12,9,7,0)'); x.fillStyle = g; x.fillRect(0, 0, W, H); }
+function caption() { x.save(); x.font = '600 26px Mono'; x.letterSpacing = '3px'; const t = 'ZENITH · RCA · 1948–1998', w = x.measureText(t).width;
+  x.fillStyle = 'rgba(12,9,7,.82)'; x.fillRect(28, H - 82, w + 40, 52); x.fillStyle = RED; x.fillRect(28, H - 82, 5, 52); x.fillStyle = CREAM; x.fillText(t, 50, H - 46); x.restore(); }
+function badge(logo) { const h = 96, w = logo.width * h / logo.height; x.drawImage(logo, W - w - 28, 24, w, h); }
+function big(parts, X, Y, s) { x.save(); x.font = `700 ${s}px Sans`; x.shadowColor = 'rgba(0,0,0,.85)'; x.shadowBlur = 24; let cx = X;
+  for (const [t, c] of parts) { x.fillStyle = c; x.fillText(t, cx, Y); cx += x.measureText(t).width; } x.restore(); }
+window.draw = async which => {
+  const logo = await load('img/logo.png');
+  if (which === 'A') { const im = await load('img/c_k023.jpg'); cover(im, .95, .45, 1.0, 'saturate(1.15) contrast(1.05)'); shadeL(.9, .55);
+    big([['31', CREAM], [' → ', CREAM], ['0.', RED]], 50, 400, 160); }
+  if (which === 'B') { const im = await load('img/aer_bl_1998.jpg'); cover(im, .45, .55, 1.35, 'grayscale(1) contrast(1.15)'); shadeL(.8, .55);
+    x.save(); x.strokeStyle = RED; x.lineWidth = 6; x.setLineDash([18, 10]); const P = [[685, 520], [860, 515], [880, 505], [1115, 505], [1215, 478], [1290, 478], [1290, 735], [1145, 738], [875, 745], [685, 745]];
+    const s = Math.max(W / 1920, H / 1080) * 1.35, ox = (W - 1920 * s) * .45, oy = (H - 1080 * s) * .55; x.beginPath(); P.forEach(([a, b], i) => i ? x.lineTo(ox + a * s, oy + b * s) : x.moveTo(ox + a * s, oy + b * s)); x.closePath(); x.stroke(); x.restore();
+    big([['MADE', CREAM]], 60, 300, 150); big([['HERE.', RED]], 60, 440, 150);
+    x.save(); x.font = '600 24px Mono'; x.letterSpacing = '3px'; x.fillStyle = CREAM; x.shadowColor = '#000'; x.shadowBlur = 10; x.fillText('RCA · BLOOMINGTON, INDIANA', 64, 500); x.restore(); }
+  if (which === 'C') { const im = await load('img/f_spacecmd1956.jpg'); cover(im, .5, .78, 1.0, 'saturate(1.1) contrast(1.06)'); shadeL(.7, .55);
+    big([['YOURS', CREAM], ['?', RED]], 60, 250, 170); }
+  caption(); badge(logo); window.DONE = true;
+};
+window.READY = true;
+</script></body></html>
