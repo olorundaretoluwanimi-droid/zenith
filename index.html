@@ -347,7 +347,7 @@ function sMap(t, s) {
     route(A, B, k, { bend: m.bend ?? .2, lw: 4, head: (a, b) => { x.save(); x.fillStyle = C.red; x.beginPath(); x.arc(a, b, 7, 0, 7); x.fill(); x.restore(); } });
     if (m.label && k > .6) { const Q = arcPath(A, B, m.bend ?? .2)(.5); txt(m.label, Q[0] + (m.lx || 0), Q[1] + (m.ly || -18), { s: 26, f: 'Mono', w: 600, c: C.red, al: 'center', a: seg(k, .6, 1), sh: 'rgba(0,0,0,.95)', id: 'mv' + i }); }
     if (m.off && k >= 1 && m.offLabel) txt(m.offLabel, B[0] - 10, B[1] - 20, { s: 26, f: 'Mono', w: 600, c: C.cream, al: 'right', sh: 'rgba(0,0,0,.95)' }); });
-  if (s.title) txt(s.title, 60, 1040, { s: 22, f: 'Mono', w: 600, ls: 4, c: C.dim, a: seg(l, .2, .8) });
+  if (s.title) txt(s.title, 60, 80, { s: 24, f: 'Mono', w: 600, ls: 4, c: C.dim, a: seg(l, .2, .8) });
   items(t, s, s.items);
 }
 

@@ -171,7 +171,7 @@ g = np.ones(N)
 for a, b in spans_v: g[int(a * SR):int(b * SR)] = np.minimum(g[int(a * SR):int(b * SR)], .36)
 g = uniform_filter1d(g, int(.5 * SR)); mus *= g[:, None]
 h7 = VO['h07']; i0, i1 = int(h7['t'] * SR), int((h7['t'] + h7['d'] + .2) * SR); fx[i0:i1] *= .55   # whistle under "This is Mill Town."
-out = mus * 9.0 + fx * .7 + voc
+out = mus * 14.0 + fx * .7 + voc
 tail = int(3.0 * SR); out[-tail:] *= np.linspace(1, 0, tail)[:, None]
 def tp_limit(x, ceil):
     from scipy.signal import resample_poly
@@ -184,4 +184,4 @@ os.makedirs(os.path.join(D, 'out'), exist_ok=True); sf.write(os.path.join(D, 'ou
 def db(a): return 20 * np.log10(np.sqrt(np.mean(a ** 2)) + 1e-12)
 vm = np.zeros(N, bool)
 for a, b in spans_v: vm[int(a * SR):int(b * SR)] = True
-print('mix', round(DUR, 1), 's | voice', round(db(voc[vm]), 1), 'bed under voice', round(db((mus * 9 + fx * .7)[vm]), 1), 'music alone', round(db((mus * 9)[~vm]), 1))
+print('mix', round(DUR, 1), 's | voice', round(db(voc[vm]), 1), 'bed under voice', round(db((mus * 14 + fx * .7)[vm]), 1), 'music alone', round(db((mus * 14)[~vm]), 1))
